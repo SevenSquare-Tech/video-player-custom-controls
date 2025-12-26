@@ -3,6 +3,8 @@
 A **custom Flutter video player** with a unique design and rich features, built on top of the official `video_player` plugin.  
 This project focuses on **custom controls**, smooth playback, and Android support.
 
+[Here's the Complete Guide to Develop a Video Player with Custom Controls in Flutter.](https://www.sevensquaretech.com/flutter-video-plater-custom-controls-code-github/)
+
 ---
 
 ## 📦 Package Information
